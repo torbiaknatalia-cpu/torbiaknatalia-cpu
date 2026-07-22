@@ -1,6 +1,6 @@
 # Junior Business Analyst👋
-
-## *Motivated Junior Business Analyst with a solid foundation in business analysis methodologies and software development processes. Experienced in gathering business requirements, analyzing workflows, and converting business objectives into well-structured functional and technical documentation. Strong communicator with a collaborative mindset and a passion for continuous learning and process improvement.*
+-----------------------------------------------------------------------------------------------------------------------------------------------
+ *Motivated Junior Business Analyst with a solid foundation in business analysis methodologies and software development processes. Experienced in gathering business requirements, analyzing workflows, and converting business objectives into well-structured functional and technical documentation. Strong communicator with a collaborative mindset and a passion for continuous learning and process improvement.*
 
 ## Key Skills
 -----------------------------------------------------------------------------------------------------------------------------------------------
